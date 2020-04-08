@@ -1,0 +1,1 @@
+I keep track of how many users are using the app, but don’t collect any personal data.
